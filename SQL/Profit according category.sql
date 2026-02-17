@@ -1,0 +1,1 @@
+select Category, sum(Profit) as total_profit from sales group by Category order by total_profit desc limit 5;

@@ -1,0 +1,1 @@
+select Discount, avg(Profit) from sales group by Discount;
